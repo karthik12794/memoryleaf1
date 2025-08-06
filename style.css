@@ -1,0 +1,186 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: black;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+  padding: 20px;
+  transition: background 0.5s, color 0.5s;
+}
+
+/* 🌿 Login Intro */
+#login-intro {
+  animation: fadeOut 3s forwards;
+  animation-delay: 3s;
+  padding-top: 150px;
+}
+
+#login-intro h1 {
+  font-size: 2.5rem;
+  animation: glow 2s infinite alternate;
+}
+
+#login-intro h2 {
+  font-size: 3.5rem;
+  color: #00ffcc;
+  margin-top: 10px;
+  animation: float 3s infinite;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #fff; }
+  to { text-shadow: 0 0 20px #00ffff, 0 0 30px #00ffff; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; visibility: hidden; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* 🔐 Passcode Screens */
+#set-passcode-screen,
+#passcode-screen {
+  display: none;
+  margin-top: 100px;
+}
+
+.passcode-inputs input {
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  margin: 0 5px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+/* 🔐 Locker */
+#locker {
+  display: none;
+  margin-top: 50px;
+}
+
+#locker-key {
+  width: 100px;
+  transition: transform 2s ease-in-out;
+}
+
+#locker-key.rotate {
+  transform: rotate(360deg);
+}
+
+/* ✨ Welcome Message */
+#welcome-message {
+  display: none;
+  margin-top: 100px;
+  font-size: 2rem;
+  animation: fadeIn 2s ease-in-out forwards;
+}
+
+/* 📖 Diary Interface */
+#diary-interface {
+  display: none;
+  margin-top: 30px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.diary-cover {
+  margin: 20px;
+}
+
+#cover-preview {
+  width: 250px;
+  height: 150px;
+  object-fit: cover;
+  border: 4px solid white;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.diary-name-input {
+  margin: 20px;
+}
+
+#diary-name {
+  padding: 10px;
+  font-size: 18px;
+  width: 250px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 18px;
+  margin: 10px;
+  background: #00ffaa;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00cc88;
+}
+
+/* 📘 Pages */
+#pages-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.diary-page {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  margin: 20px;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 10px;
+  border: 2px dashed white;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  resize: vertical;
+}
+
+input[type=\"file\"] {
+  margin-top: 10px;
+}
+
+img.preview-img {
+  width: 100px;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background: #111;
+  color: #eee;
+}
+
+#brightness-slider {
+  margin-left: 10px;
+}
